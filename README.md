@@ -154,12 +154,14 @@
 | ------- |
 | [0191-number-of-1-bits](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/0191-number-of-1-bits) |
 | [0268-missing-number](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/0268-missing-number) |
+| [0338-counting-bits](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/0338-counting-bits) |
 | [0389-find-the-difference](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/0389-find-the-difference) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/0405-convert-a-number-to-hexadecimal) |
 ## Dynamic Programming
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/0005-longest-palindromic-substring) |
+| [0338-counting-bits](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/0338-counting-bits) |
 | [0392-is-subsequence](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/0392-is-subsequence) |
 | [0494-target-sum](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/0494-target-sum) |
 | [0509-fibonacci-number](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/0509-fibonacci-number) |
