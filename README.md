@@ -22,6 +22,7 @@
 ## Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/0042-trapping-rain-water) |
 | [1021-remove-outermost-parentheses](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Bracket Sequences
@@ -61,6 +62,7 @@
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0042-trapping-rain-water](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/0042-trapping-rain-water) |
 | [0057-insert-interval](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/0057-insert-interval) |
 | [0219-contains-duplicate-ii](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/0219-contains-duplicate-ii) |
 | [0268-missing-number](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/0268-missing-number) |
@@ -126,6 +128,7 @@
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/0005-longest-palindromic-substring) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0042-trapping-rain-water](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/0042-trapping-rain-water) |
 | [0344-reverse-string](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/0345-reverse-vowels-of-a-string) |
 | [0349-intersection-of-two-arrays](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/0349-intersection-of-two-arrays) |
@@ -162,6 +165,7 @@
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/0005-longest-palindromic-substring) |
+| [0042-trapping-rain-water](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/0042-trapping-rain-water) |
 | [0338-counting-bits](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/0338-counting-bits) |
 | [0392-is-subsequence](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/0392-is-subsequence) |
 | [0494-target-sum](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/0494-target-sum) |
@@ -239,4 +243,8 @@
 |  |
 | ------- |
 | [0206-reverse-linked-list](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/0206-reverse-linked-list) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
