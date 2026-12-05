@@ -72,6 +72,7 @@
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1800-maximum-ascending-subarray-sum](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/1800-maximum-ascending-subarray-sum) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2428-maximum-sum-of-an-hourglass](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/2428-maximum-sum-of-an-hourglass) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
@@ -202,6 +203,7 @@
 ## Prefix Sum
 |  |
 | ------- |
+| [2428-maximum-sum-of-an-hourglass](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/2428-maximum-sum-of-an-hourglass) |
 | [3364-minimum-positive-sum-subarray](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/3364-minimum-positive-sum-subarray) |
 ## Divide and Conquer
 |  |
@@ -247,4 +249,8 @@
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/0042-trapping-rain-water) |
+## Matrix
+|  |
+| ------- |
+| [2428-maximum-sum-of-an-hourglass](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/2428-maximum-sum-of-an-hourglass) |
 <!---LeetCode Topics End-->
