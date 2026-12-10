@@ -71,6 +71,7 @@
 | [0349-intersection-of-two-arrays](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0494-target-sum](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/0494-target-sum) |
 | [0598-range-addition-ii](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/0598-range-addition-ii) |
+| [0867-transpose-matrix](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/0867-transpose-matrix) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1748-sum-of-unique-elements](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/1748-sum-of-unique-elements) |
 | [1800-maximum-ascending-subarray-sum](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/1800-maximum-ascending-subarray-sum) |
@@ -142,6 +143,7 @@
 |  |
 | ------- |
 | [0415-add-strings](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/0415-add-strings) |
+| [0867-transpose-matrix](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/0867-transpose-matrix) |
 | [1688-count-of-matches-in-tournament](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/1688-count-of-matches-in-tournament) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3360-stone-removal-game](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/3360-stone-removal-game) |
@@ -257,6 +259,7 @@
 ## Matrix
 |  |
 | ------- |
+| [0867-transpose-matrix](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/0867-transpose-matrix) |
 | [2428-maximum-sum-of-an-hourglass](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/2428-maximum-sum-of-an-hourglass) |
 ## Counting
 |  |
