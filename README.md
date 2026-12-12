@@ -221,18 +221,22 @@
 ## Tree
 |  |
 | ------- |
+| [0112-path-sum](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/0112-path-sum) |
 | [0404-sum-of-left-leaves](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/0404-sum-of-left-leaves) |
 ## Depth-First Search
 |  |
 | ------- |
+| [0112-path-sum](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/0112-path-sum) |
 | [0404-sum-of-left-leaves](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/0404-sum-of-left-leaves) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0112-path-sum](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/0112-path-sum) |
 | [0404-sum-of-left-leaves](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/0404-sum-of-left-leaves) |
 ## Binary Tree
 |  |
 | ------- |
+| [0112-path-sum](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/0112-path-sum) |
 | [0404-sum-of-left-leaves](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/0404-sum-of-left-leaves) |
 ## Knapsack Problem
 |  |
