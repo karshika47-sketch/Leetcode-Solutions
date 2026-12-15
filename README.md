@@ -57,6 +57,7 @@
 | [1688-count-of-matches-in-tournament](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/1688-count-of-matches-in-tournament) |
 | [2235-add-two-integers](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/2235-add-two-integers) |
 | [2409-count-days-spent-together](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/2409-count-days-spent-together) |
+| [2413-smallest-even-multiple](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/2413-smallest-even-multiple) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3360-stone-removal-game](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -252,6 +253,7 @@
 ## Number Theory
 |  |
 | ------- |
+| [2413-smallest-even-multiple](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/2413-smallest-even-multiple) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Greedy
 |  |
