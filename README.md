@@ -59,6 +59,7 @@
 | [2235-add-two-integers](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/2235-add-two-integers) |
 | [2409-count-days-spent-together](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/2409-count-days-spent-together) |
 | [2413-smallest-even-multiple](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/2413-smallest-even-multiple) |
+| [2469-convert-the-temperature](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/2469-convert-the-temperature) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3360-stone-removal-game](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/3411-maximum-subarray-with-equal-products) |
