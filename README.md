@@ -84,6 +84,7 @@
 | [0494-target-sum](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/0494-target-sum) |
 | [0598-range-addition-ii](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/0598-range-addition-ii) |
 | [0605-can-place-flowers](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/0605-can-place-flowers) |
+| [0724-find-pivot-index](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/0724-find-pivot-index) |
 | [0867-transpose-matrix](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/0867-transpose-matrix) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/1431-kids-with-the-greatest-number-of-candies) |
@@ -230,6 +231,7 @@
 ## Prefix Sum
 |  |
 | ------- |
+| [0724-find-pivot-index](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/0724-find-pivot-index) |
 | [2428-maximum-sum-of-an-hourglass](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/2428-maximum-sum-of-an-hourglass) |
 | [3364-minimum-positive-sum-subarray](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/3364-minimum-positive-sum-subarray) |
 ## Divide and Conquer
