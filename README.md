@@ -13,6 +13,7 @@
 | [0392-is-subsequence](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/0392-is-subsequence) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0415-add-strings](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/0415-add-strings) |
+| [0443-string-compression](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/0443-string-compression) |
 | [0504-base-7](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/0504-base-7) |
 | [1021-remove-outermost-parentheses](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/1021-remove-outermost-parentheses) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/1071-greatest-common-divisor-of-strings) |
@@ -157,6 +158,7 @@
 | [0345-reverse-vowels-of-a-string](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/0345-reverse-vowels-of-a-string) |
 | [0349-intersection-of-two-arrays](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0392-is-subsequence](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/0392-is-subsequence) |
+| [0443-string-compression](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/0443-string-compression) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1768-merge-strings-alternately](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/1768-merge-strings-alternately) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
