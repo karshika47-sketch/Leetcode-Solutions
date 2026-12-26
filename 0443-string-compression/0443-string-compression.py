@@ -1,0 +1,18 @@
+class Solution:
+    def compress(self, chars: list[str]) -> int:
+        i=0
+        answer=0
+        while i<len(chars):
+            letter=chars[i]
+            count=0
+            while i<len(chars) and chars[i]==letter:
+                count+=1
+                i+=1
+            chars[answer]=letter
+            answer+=1
+            if count>1:
+                for c in str(count):
+                    chars[answer]=c
+                    answer+=1
+        return answer                
+        
