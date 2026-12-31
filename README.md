@@ -50,6 +50,7 @@
 | [0389-find-the-difference](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/0389-find-the-difference) |
 | [1748-sum-of-unique-elements](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/1748-sum-of-unique-elements) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
+| [2215-find-the-difference-of-two-arrays](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Math
@@ -97,6 +98,7 @@
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2215-find-the-difference-of-two-arrays](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2428-maximum-sum-of-an-hourglass](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/2428-maximum-sum-of-an-hourglass) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/karshika47-sketch/Leetcode-Solutions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
